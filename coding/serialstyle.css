@@ -1,0 +1,135 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.background-up-container {
+  background-image: url('./images/меню.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top;
+  width: 100%;
+  height: 10%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+}
+.background-down-container {
+  background-image: url('./images/breno-machado-in9-n0JwgZ0-unsplash.jpg');
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: center top;
+  background-attachment: scroll;
+  width: 100%;
+  height: 85%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 265vh;
+}
+.button {
+  margin-top: 10px;
+}
+button {
+  width: 120px;
+  height: 30px;
+  background-color: red;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  transition: background-color 0.3s;
+  margin-right: 10px;
+}
+button:hover {
+  background-color: #8B0000;
+}
+input[type="text"] {
+  width: 200px;
+  height: 25px;
+  border: none;
+  border-radius: 20px;
+  padding: 5px;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-right: 10px;
+}
+img {
+  width: calc(20% - 10px); /* Змінено: 20% ширина зображення з відступом */
+  margin-bottom: 20px; /* Додано: простір між фотографіями */
+  border-radius: 25px; /* заокруглені кути */
+  box-shadow: 1px 3px 5px red; /* тінь червоного кольору */
+  width: 150px;
+}
+h1 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: white;
+}
+.Serials {
+ padding-left: 550px;
+ 
+}
+.serial-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 колонок */
+  gap: 20px;
+  padding: 20px;
+}
+.serial-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 25px;
+  height: 35vh;
+}
+
+footer {
+  background-color: black; /* Колір фону */
+  color: white; /* Колір тексту */
+  padding: 20px; /* Відступи всередині підвалу */
+  display: flex; /* Використовуємо Flexbox для розміщення елементів */
+  justify-content: space-between; /* Рівномірний розподіл елементів по ширині */
+  width: 96.7%;
+}
+
+.content {
+  display: flex; /* Використовуємо Flexbox для розміщення іконок соціальних мереж */
+  align-items: center; /* Вирівнювання іконок по вертикалі по центру */
+}
+
+.content a {
+  margin-right: 0px; /* Відступи між іконками */
+}
+
+.content img {
+  margin-left: 50px; /* Більший відступ зліва */
+  width: 30px; /* Зміна розміру іконок */
+  height: auto; /* Автоматичне збереження співвідношення сторін */
+}
+
+
+.info {
+  text-align: left; /* Вирівнювання тексту контактної інформації по лівому краю */
+}
+
+.info p {
+  margin: 5px 0; /* Відступи між рядками контактної інформації */
+  padding-right: 25px;
+}
+
+button.logo {
+  padding-top: 0; /* Remove padding to fit image exactly */
+  
+}
+
+button.logo img {
+  
+  width: 80%;
+  height: 55px;
+  border-radius: 25px; /* Add rounded corners if desired */
+  margin-top: 200px;
+  margin-bottom: -15px;
+}

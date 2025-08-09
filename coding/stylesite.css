@@ -1,0 +1,195 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.background-up-container {
+  background-image: url('./images/меню.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top;
+  width: 100%;
+  height: 10%; /* Змінено висоту на висоту екрана */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+}
+.background-down-container{
+  background-image: url('./images/breno-machado-in9-n0JwgZ0-unsplash.jpg');
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: center top;
+  background-attachment: scroll;
+  width: 100%;
+  height: 85%; /* Змінено висоту на висоту екрана */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+  height: 200vh;
+
+  
+}
+
+button {
+  width: 120px;
+  height: 30px;
+  background-color: red; /* Червоний колір фону */
+  border: none;
+  border-radius: 30px;
+  color: white;
+  transition: background-color 0.3s; /* Додано анімацію для зміни кольору */
+}
+button:hover {
+  background-color: #8B0000; /* Темно-червоний колір фону при наведенні */
+}
+button, input[type="text"] {
+  margin-right: 10px; /* Відступ між елементами */
+  border-radius: 20px;
+  
+}
+
+input[type="text"] {
+  width: 200px; /* Збільшена ширина поля вводу */
+  height: 25px; /* Збільшена висота поля вводу */
+  border: none;
+  border-radius: 20px;
+  padding: 5px; /* Внутрішні відступи */
+  font-size: 16px; /* Розмір шрифту */
+  background-color: rgba(255, 255, 255, 0.7); /* Прозорий білий фон */
+  color: #333; /* Колір тексту */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Тінь */
+}
+h2{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: white;
+}
+
+img {
+  width: calc(20% - 10px); /* Змінено: 20% ширина зображення з відступом */
+  margin-bottom: 20px; /* Додано: простір між фотографіями */
+  border-radius: 25px; /* заокруглені кути */
+  box-shadow: 1px 3px 5px red; /* тінь червоного кольору */
+  width: 150px;
+}.background-down-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.Film_2 {
+  margin-top: 10px;
+  padding-top: 20px;
+  text-shadow: 2px 2px 4px red;
+  text-decoration: none;
+}
+
+.Films {
+  margin-bottom: 8px;
+  margin-top: 20px;
+  padding-left: 20px;
+  padding-top: 20px;
+}
+
+.Film_2 img {
+  
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  height: 32vh;
+}
+
+
+
+.Serial_2 {
+  margin-top: 10px;
+  padding-top: 10px;
+  text-shadow: 2px 2px 4px red;
+
+}
+.Serials {
+  margin-bottom: 8px;
+  margin-top: 1px;
+  padding-left: 20px;
+  padding-top: 15px;
+}
+
+.Serial_2 img {
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  height: 32vh;
+
+  
+}
+
+.Anime_2 {
+margin-top: 10px;
+padding-top: 10px;
+text-shadow: 2px 2px 4px red;
+}
+.Anime {
+margin-bottom: 8px;
+margin-top: 1px;
+padding-left: 20px;
+padding-top: 15px;
+
+}
+.Anime_2 img {
+margin-right: 10px;
+margin-left: 10px;
+margin-bottom: 20px;
+height: 32vh;
+}
+.Cartoons_2 {
+margin-top: 10px;
+padding-top: 10px;
+text-shadow: 2px 2px 4px red;
+}
+.Cartoons {
+margin-bottom: 8px;
+margin-top: 1px;
+padding-left: 20px;
+padding-top: 15px;  
+}
+.Cartoons_2 img {
+margin-right: 10px;
+margin-left: 10px;
+margin-bottom: 30px;
+height: 32vh;
+}
+
+footer {
+background-color: black; /* Колір фону */
+color: white; /* Колір тексту */
+padding: 20px; /* Відступи всередині підвалу */
+display: flex; /* Використовуємо Flexbox для розміщення елементів */
+justify-content: space-between; /* Рівномірний розподіл елементів по ширині */
+width: 100%;
+}
+
+.content {
+display: flex; /* Використовуємо Flexbox для розміщення іконок соціальних мереж */
+align-items: center; /* Вирівнювання іконок по вертикалі по центру */
+}
+
+.content a {
+margin-right: 0px; /* Відступи між іконками */
+}
+
+.content img {
+margin-left: 50px; /* Більший відступ зліва */
+width: 30px; /* Зміна розміру іконок */
+height: auto; /* Автоматичне збереження співвідношення сторін */
+}
+
+
+.info {
+text-align: left; /* Вирівнювання тексту контактної інформації по лівому краю */
+}
+
+.info p {
+margin: 5px 0; /* Відступи між рядками контактної інформації */
+}
